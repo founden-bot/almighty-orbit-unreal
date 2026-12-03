@@ -1,0 +1,46 @@
+# Almighty Orbit: Unreal Engine 5 Animated FBX & GLB Starter (MIT)
+
+Drop-in animated 3D character starter for **Unreal Engine 5 (5.3 / 5.4 / 5.5+)**: includes the MIT-licensed **Orbit** character (`Orbit.fbx` with `Idle.fbx` and `Wave.fbx` clips, plus `orbit.glb`) and a minimal UE5 C++ `ASkeletalMeshActor` helper (`OrbitAnimActor.h` / `OrbitAnimActor.cpp`) for swapping animation clips cleanly.
+
+Full step-by-step Unreal Engine 5 import walkthrough (Interchange Pipeline, Skeletal Mesh + Material/Texture embedding, scale/axis setup):
+https://almighty.you/guides/import-glb-fbx-unreal-engine
+
+## What is included
+
+- `Content/AlmightyOrbit/Models/Orbit.fbx` - Skinned character mesh and skeleton (binary FBX 7.4)
+- `Content/AlmightyOrbit/Models/Idle.fbx` - Named `Idle` animation sequence (2.5s)
+- `Content/AlmightyOrbit/Models/Wave.fbx` - Named `Wave` animation sequence (2.4s)
+- `Content/AlmightyOrbit/Models/orbit.glb` - Single merged GLB containing mesh, skeleton, and both clips (`Idle` and `Wave`) for UE5 Interchange glTF import
+- `Source/AlmightyOrbit/OrbitAnimActor.h` & `OrbitAnimActor.cpp` - Minimal UE5 C++ actor that plays `Idle` on `BeginPlay` and exposes Blueprint-callable `PlayIdle()` and `PlayWave()` helpers
+
+## Quick start in Unreal Engine 5
+
+1. Open your UE5 project Content Browser and create a folder `/Game/AlmightyOrbit/`.
+2. Drag `Orbit.fbx` into `/Game/AlmightyOrbit/`:
+   - Ensure **Skeletal Mesh** and **Import Mesh** are enabled (Interchange or legacy FBX).
+   - Enable **Import Materials** and **Import Textures** so embedded PBR maps unpack cleanly.
+3. Drag `Idle.fbx` and `Wave.fbx` into the same folder, selecting `Orbit_Skeleton` as the target Skeleton (uncheck **Import Mesh**).
+4. Place `SK_Orbit` in your level, or use `OrbitAnimActor` (or a Blueprint Animation Mode = Use Animation Asset) to play `Idle` and `Wave`.
+
+## Convert your own GLB, VRM, or Mixamo FBX for Unreal Engine 5
+
+- **GLB / glTF / OBJ / VRM to binary FBX 7.4 (embedded PBR textures + skeleton + animations):** https://almighty.you/glb-to-fbx?utm_source=github&utm_medium=readme&utm_campaign=unreal-orbit
+- **Embed loose PNG/JPEG textures into an existing FBX:** https://almighty.you/fbx-embed-textures?utm_source=github&utm_medium=readme&utm_campaign=unreal-orbit
+- **Inspect or Draco-compress GLB files locally in your browser (no upload):** https://almighty.you/tools?utm_source=github&utm_medium=readme&utm_campaign=unreal-orbit
+
+## Generate original game characters & props in Almighty Studio
+
+Need custom characters or props for your UE5 prototype? [Almighty Studio](https://almighty.you/?from=unreal&utm_source=github&utm_medium=readme&utm_campaign=unreal-orbit) generates textured 3D models from text prompts or concept art and exports **Web GLB**, **Draco Compact GLB**, **Mixamo-ready FBX** (with embedded PBR textures), and **STL**.
+
+Start with a free 3-credit trial ($0 card check, never billed, no subscription) or grab the [$5 Starter pack (10 credits / 6 models, one-time, prepaid cards accepted)](https://almighty.you/?buy=pack-10&utm_source=github&utm_medium=readme&utm_campaign=unreal-orbit).
+
+## More engine starters (MIT)
+
+- **three.js + Vite:** [almighty-orbit-threejs](https://github.com/founden-bot/almighty-orbit-threejs) ([guide](https://almighty.you/mixamo-three-js))
+- **Godot 4:** [almighty-orbit-godot](https://github.com/founden-bot/almighty-orbit-godot) ([guide](https://almighty.you/guides/import-animated-glb-godot))
+- **Babylon.js 9 + Vite:** [almighty-orbit-babylonjs](https://github.com/founden-bot/almighty-orbit-babylonjs) ([guide](https://almighty.you/guides/import-animated-glb-babylonjs))
+- **Unity 2022.3 / Unity 6:** [almighty-orbit-unity](https://github.com/founden-bot/almighty-orbit-unity) ([guide](https://almighty.you/guides/import-glb-fbx-unity))
+
+## License
+
+MIT License. See [LICENSE](LICENSE).
