@@ -112,3 +112,6 @@ All tools below run 100% client-side in your browser with no account and no serv
 - [Sketchfab Alternative (Zero-Upload Private GLB/FBX/USDZ Viewer)](https://almighty.you/sketchfab-alternative)
 - [Spline Alternative (Local GLB Compression & Web3D Prep)](https://almighty.you/spline-alternative)
 - [Browse All 170+ Free Zero-Upload Browser 3D Tools](https://almighty.you/tools)
+
+## Mixamo & IK Retargeter Guide
+- [Mixamo to Unreal Engine 5.4+ IK Retargeter & Root Motion Fix](https://almighty.you/guides/mixamo-to-unreal-engine-5-ik-retargeter) - Lock sliding X/Z hip drift in-place, pack PBR textures into binary FBX 7.4, and align Mixamo rigs cleanly onto UE5 Manny & Quinn.
