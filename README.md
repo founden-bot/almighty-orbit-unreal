@@ -32,7 +32,7 @@ https://almighty.you/guides/import-glb-fbx-unreal-engine
 
 Need custom characters or props for your UE5 prototype? [Almighty Studio](https://almighty.you/?from=unreal&utm_source=github&utm_medium=readme&utm_campaign=unreal-orbit) generates textured 3D models from text prompts or concept art and exports **Web GLB**, **Draco Compact GLB**, **Mixamo-ready FBX** (with embedded PBR textures), and **STL**.
 
-Start with a free 3-credit trial ($0 card check, never billed, no subscription) or grab the [$5 Starter pack (10 credits / 6 models, one-time, prepaid cards accepted)](https://almighty.you/?buy=pack-10&utm_source=github&utm_medium=readme&utm_campaign=unreal-orbit).
+Try [Photo to 3D ($2 see-it-first, no signup)](https://almighty.you/photo-to-3d-model?utm_source=github&utm_medium=readme&utm_campaign=unreal-orbit), [Rigged Game Characters ($5 single, 4 for $15, 10 for $30)](https://almighty.you/game-characters?utm_source=github&utm_medium=readme&utm_campaign=unreal-orbit), or grab the [$5 Starter pack (3 models, one-time, prepaid cards accepted)](https://almighty.you/?buy=pack-10&utm_source=github&utm_medium=readme&utm_campaign=unreal-orbit).
 
 ## More engine starters (MIT)
 
@@ -134,7 +134,7 @@ Generate rigged, centimeter-scale FBX/GLB characters and textured props for Unre
 - **Picture or description to rigged 65-bone animated UE5 character ($5, 10 moves, 1 free redo):** [almighty.you/game-characters](https://almighty.you/game-characters?utm_source=github&utm_medium=readme&utm_campaign=almighty_orbit_unreal)
 - **Auto-rig quadrupeds, creatures, or non-T-pose characters (free check, $2 Look-First):** [almighty.you/auto-rig-animal](https://almighty.you/auto-rig-animal?utm_source=github&utm_medium=readme&utm_campaign=almighty_orbit_unreal)
 - **Paint PBR textures onto untextured meshes ($2 Look-First):** [almighty.you/ai-texture-3d-model](https://almighty.you/ai-texture-3d-model?utm_source=github&utm_medium=readme&utm_campaign=almighty_orbit_unreal)
-- **Repeat-maker credit packs:** [$5 for 6 models / $15 for 20 models](https://almighty.you/pricing?utm_source=github&utm_medium=readme&utm_campaign=almighty_orbit_unreal#packs).
+- **Repeat-maker credit packs:** [$5 for 3 models / $15 for 10 models / $50 for 35 models](https://almighty.you/pricing?utm_source=github&utm_medium=readme&utm_campaign=almighty_orbit_unreal#packs) (credits never expire).
 
 ## Blender 4.0-5.0 Export Audit Add-on & Commercial 3D Packs
 
